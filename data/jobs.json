@@ -1,6 +1,6 @@
 {
  "version": "1.4",
- "fetched_at": "2026-12-09T16:16:21.407882+00:00",
+ "fetched_at": "2026-12-10T17:55:08.843448+00:00",
  "job_count": 0,
  "errors": [
   "jsearch [Key Account Manager]: HTTP 403 {\"message\":\"You are not subscribed to this API.\"}",
